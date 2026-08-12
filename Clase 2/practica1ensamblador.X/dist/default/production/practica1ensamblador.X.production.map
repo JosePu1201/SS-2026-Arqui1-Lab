@@ -1,0 +1,44 @@
+MPLINK 5.09, LINKER
+Linker Map File - Created Tue Aug 11 22:50:09 2026
+
+                                 Section Info
+                  Section       Type    Address   Location Size(Bytes)
+                ---------  ---------  ---------  ---------  ---------
+                   .org_0       code   0x000000    program   0x000020
+                   .cinit    romdata   0x000010    program   0x000004
+.config_2007_BUILD/DEFAULT/PRODUCTION/MAIN.O       code   0x002007    program   0x000002
+
+
+
+                              Program Memory Usage 
+                               Start         End      
+                           ---------   ---------      
+                            0x000000    0x000011      
+                            0x002007    0x002007      
+            19 out of 2182 program addresses used, program memory utilization is 0%
+
+
+
+                              Symbols - Sorted by Name
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+               APAGAR_LED   0x00000c    program     static /home/jose/Documentos/10moSemestre/practicaFinal/Practicas/practica1ensamblador.X/main.asm
+              CAMBIAR_LED   0x000008    program     static /home/jose/Documentos/10moSemestre/practicaFinal/Practicas/practica1ensamblador.X/main.asm
+             ENCENDER_LED   0x00000a    program     static /home/jose/Documentos/10moSemestre/practicaFinal/Practicas/practica1ensamblador.X/main.asm
+        ESPERAR_FIN_PULSO   0x00000d    program     static /home/jose/Documentos/10moSemestre/practicaFinal/Practicas/practica1ensamblador.X/main.asm
+            ESPERAR_PULSO   0x000006    program     static /home/jose/Documentos/10moSemestre/practicaFinal/Practicas/practica1ensamblador.X/main.asm
+                   INICIO   0x000001    program     static /home/jose/Documentos/10moSemestre/practicaFinal/Practicas/practica1ensamblador.X/main.asm
+
+
+
+                              Symbols - Sorted by Address
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+                   INICIO   0x000001    program     static /home/jose/Documentos/10moSemestre/practicaFinal/Practicas/practica1ensamblador.X/main.asm
+            ESPERAR_PULSO   0x000006    program     static /home/jose/Documentos/10moSemestre/practicaFinal/Practicas/practica1ensamblador.X/main.asm
+              CAMBIAR_LED   0x000008    program     static /home/jose/Documentos/10moSemestre/practicaFinal/Practicas/practica1ensamblador.X/main.asm
+             ENCENDER_LED   0x00000a    program     static /home/jose/Documentos/10moSemestre/practicaFinal/Practicas/practica1ensamblador.X/main.asm
+               APAGAR_LED   0x00000c    program     static /home/jose/Documentos/10moSemestre/practicaFinal/Practicas/practica1ensamblador.X/main.asm
+        ESPERAR_FIN_PULSO   0x00000d    program     static /home/jose/Documentos/10moSemestre/practicaFinal/Practicas/practica1ensamblador.X/main.asm
+
+
